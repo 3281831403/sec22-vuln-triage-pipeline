@@ -1,0 +1,8 @@
+[project]
+name = "sec22-vuln-triage-pipeline"
+version = "0.1.0"
+description = "vulnerability triage pipeline trading hit quality against query cost, snapshot size, ingest cost, cache/index agreement, refusal handling and repeatability"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
